@@ -8,7 +8,7 @@ This proposal answers one question: **who gets how much of the money the Union e
 - Work is measured in **points**. Before work starts, the team estimates every task in points. When the task is accepted, whoever did it earns **the estimate, not the hours they spent.**
 - Your share of anything is **your points ÷ everyone's points** on that thing.
 - **Co-op products** pay out every month: **60%** to the product's contributors by their lifetime points on it, **25%** to the treasury, and **15%** to the active members pool. That's 12:5:3 **[placeholder]**, the same as the [Economic model](model.md).
-- **Client work** pays out when the client accepts and pays a milestone: **85%** to the members who did it, by their points on that milestone, and **15%** to the treasury. That's 17:3 **[placeholder]**.
+- **Client work**, including **public tenders**, pays out when the client accepts and pays a milestone: **85%** to the members who did it, by their points on that milestone, and **15%** to the treasury. That's 17:3 **[placeholder]**.
 - **The active members pool** is paid **once a quarter**, by the points each member earned in that quarter, across all products, client work and commons work.
 - **Sponsorship** goes 100% to the treasury. The Stewards set the budget.
 - **Leaving** keeps your product contributor share forever. You stop getting pool payouts once you stop contributing.
@@ -89,6 +89,16 @@ treasury      += 15% × fee
 - Payouts follow the money in. A milestone that's delivered but not yet accepted or paid pays nothing yet.
 - Rework the client asks for is done within the agreed points, unless the Lead re-estimated before delivery. This is the same rule as for products.
 - Client points also count toward the active members pool, in the month the work is accepted internally.
+
+### Public tenders are client work
+A contract won in a public tender follows the same rules as any other client work. The public body is the client, and the contract's stages or lots are the milestones. The split is the same 85/15. Estimates, re-estimates and acceptance work the same way, and so do team commitments and members stepping away (see [Team selection, PR #25](https://github.com/unitedradicals/charter/pull/25)).
+
+Tenders bring a few obligations that ordinary client work often doesn't. These are open questions for now:
+- **Performance guarantee.** Tenders often ask for a guarantee, e.g. 10% of the contract value, held until the work is done. That's money locked up, so it belongs in the expenses proposal.
+- **Late-delivery penalties.** Public contracts often fine late delivery. Should a penalty come out of the team's 85%, the treasury's 15%, or both in proportion?
+- **Warranty and maintenance.** Many tenders require support for a fixed period after delivery. Who commits to it, and how is it estimated, when the original team may have moved on?
+- **Bid preparation.** Preparing a bid takes real work, and many bids are lost. Does it earn commons points, or points only if we win?
+- **Consortium partners.** If we bid together with other companies, including members' own, how is their share set before the 85/15 split?
 
 ## 4. Active members pool
 The pool collects **15%** of every product's revenue each month. At the end of each calendar quarter (Mar, Jun, Sep and Dec) it's paid out in full:
@@ -221,7 +231,7 @@ gantt
 
 ## Not covered here
 Each of these is a separate decision:
-- **Expenses and debts:** how product and client expenses are paid, whether the treasury lends to products, and whether loans are repaid before payouts.
+- **Expenses and debts:** how product and client expenses are paid, whether the treasury lends to products, whether loans are repaid before payouts, and how tender guarantees are funded.
 - **Point decay:** whether old points count less in the contributor share over time.
 - **Early-risk bonus:** whether points earned before a product has any revenue count extra, e.g. ×2.
 - **Taxes and payment mechanics:** these depend on the [legal entity](legal-entity-options.md).

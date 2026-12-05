@@ -5,7 +5,7 @@ Guidance for AI coding agents (Claude Code, Codex, Cursor, Copilot…) working i
 ## What this repo is
 The **founding documents of United Radicals**, a worker-owned co-op of software engineers displaced by AI. Members propose products, vote on what to build, build in small teams and share the revenue. This repo is **public**. It holds the rules (Charter), the vision (Manifesto), governance and economics docs, and brand assets. GitHub Discussions on this repo are the **official membership record** and where proposals and votes happen.
 
-Everything is a **v0.1 draft**. Values marked **[placeholder]** are set by founding members in the [Founding round](docs/founding-round.md) (ratification vote Dec 7–13, 2026).
+The Charter and the governance and economics docs are **v1.0**, set by the founding members in the [Founding round](docs/founding-round.md). Other docs are still v0.1 drafts. Values in v1.0 docs change only through a Charter amendment.
 
 ## The United Radicals repos
 | Repo | Visibility | What |
@@ -32,7 +32,7 @@ Everything is a **v0.1 draft**. Values marked **[placeholder]** are set by found
 
 ## Rules
 1. **Governance docs change through pull requests**, never by pushing to `main`. That covers the Manifesto, Charter, governance, economics and the founding round. Members review and comment there. When the idea came from a member, credit them by GitHub handle in the commit and the PR. Typo fixes and agent/tooling files may go straight to `main`.
-2. **Keep numbers consistent.** A value such as the backer threshold (5), quorum (20% or 30%), vote duration (7 or 14 days), the 2× vote cap or the revenue splits (60/25/15 for products, 85/15 for client work) appears in several files: `CHARTER.md`, `docs/governance/*`, `docs/economics/model.md`, `docs/founding-round.md`, `CONTRIBUTING.md`, `docs/open-questions.md`. Change one, grep for and change all. Keep **[placeholder]** until a value is ratified.
+2. **Keep numbers consistent.** A value such as the backer threshold (5), quorum (20% or 30%), vote duration (7 or 14 days), the 2× vote cap or the revenue splits (60/25/15 for products, 85/15 for client work) appears in several files: `CHARTER.md`, `docs/governance/*`, `docs/economics/model.md`, `docs/founding-round.md`, `CONTRIBUTING.md`, `docs/open-questions.md`. Change one, grep for and change all. Values in v1.0 docs are ratified; change them only through an amendment PR.
 3. **The Manifesto lives in two places.** When `MANIFESTO.md` changes, apply the same edit to `src/content/manifesto.md` in the website repo. The two files are identical except for the italic draft note on line 3.
 4. **Links:**
    - Discord: always `https://unitedradicals.com/discord`, never a raw `discord.gg` invite, because invites change.

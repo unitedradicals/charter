@@ -14,9 +14,9 @@
 - [x] Community spaces created: GitHub organization, Discord server, r/unitedradicals
 - [x] Turn on GitHub Discussions for proposals
 - [ ] Set up Discord channels and roles
-- [ ] Soft launch to personal networks (from Nov 18); recruit the first 25 founding members
+- [ ] Soft launch to personal networks (from Nov 18); a founding core sets the rules before the public launch
 - [ ] **Ratification vote** of the Charter by founding members (Dec 7–13, see [Founding round](founding-round.md))
-- [ ] First Stewards Council election (January 2027)
+- [ ] First Stewards Council confirmed with the ratification vote
 
 ## Phase 1 — First win (~2 → 6 months)
 **Goal:** prove the model works by shipping something and earning first revenue.

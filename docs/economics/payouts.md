@@ -1,14 +1,14 @@
 # Payouts: points and revenue sharing
 
-*v0.1 proposal, for discussion. Values marked **[placeholder]** are set by vote. It builds on the [Economic model](model.md) and doesn't change its splits.*
+*v1.0, part of the [Charter](../../CHARTER.md) package. It builds on the [Economic model](model.md) and doesn't change its splits.*
 
 This proposal answers one question: **who gets how much of the money the Union earns.** It covers how work is measured (points), how product and client revenue are shared, and how the active members pool is paid. Expenses and debts are left out on purpose and will get their own proposal (see [Not covered here](#not-covered-here)).
 
 ## In short
 - Work is measured in **points**. Before work starts, the team estimates every task in points. When the task is accepted, whoever did it earns **the estimate, not the hours they spent.**
 - Your share of anything is **your points ÷ everyone's points** on that thing.
-- **Co-op products** pay out every month: **60%** to the product's contributors by their lifetime points on it, **25%** to the treasury, and **15%** to the active members pool. That's 12:5:3 **[placeholder]**, the same as the [Economic model](model.md).
-- **Client work**, including **public tenders**, pays out when the client accepts and pays a milestone: **85%** to the members who did it, by their points on that milestone, and **15%** to the treasury. That's 17:3 **[placeholder]**.
+- **Co-op products** pay out every month: **60%** to the product's contributors by their lifetime points on it, **25%** to the treasury, and **15%** to the active members pool. That's 12:5:3, the same as the [Economic model](model.md).
+- **Client work**, including **public tenders**, pays out when the client accepts and pays a milestone: **85%** to the members who did it, by their points on that milestone, and **15%** to the treasury. That's 17:3.
 - **The active members pool** is paid **once a quarter**, by the points each member earned in that quarter, across all products, client work and commons work.
 - **Sponsorship** goes 100% to the treasury. The Stewards set the budget.
 - **Leaving** keeps your product contributor share forever. You stop getting pool payouts once you stop contributing.
@@ -26,17 +26,17 @@ flowchart LR
 ```
 
 ## 1. Points
-A point is a unit of agreed work. To calibrate, **1 point ≈ 1 hour of focused work by an experienced engineer [placeholder]**. Products and client work use the same scale, because both feed the same pool.
+A point is a unit of agreed work. To calibrate, **1 point ≈ 1 hour of focused work by an experienced engineer**. Products and client work use the same scale, because both feed the same pool.
 
 **How points are earned:**
 1. **Estimate first.** Before a product or client contract starts, the team breaks it into milestones and tasks and estimates each task in points. The estimate is public.
 2. **Earn on acceptance.** A task's points go to whoever did it once it's reviewed and merged, or once the milestone is accepted. A fast member earns the same points in less time. A slow member doesn't earn more.
 3. **Re-estimate in the open.** If a task turns out bigger than expected, the Project Lead re-estimates it *before* it's finished, and the change is logged with a reason. Re-estimating after the fact isn't allowed.
-4. **Reviews earn points.** The reviewer of an accepted task earns **10% [placeholder]** of its points, on top of the doer's points.
-5. **Unplanned work** like urgent bugs, ops and support can be logged at **1 point per hour [placeholder]**, approved by the Lead, up to **20 points per member per month [placeholder]**.
+4. **Reviews earn points.** The reviewer of an accepted task earns **10%** of its points, on top of the doer's points.
+5. **Unplanned work** like urgent bugs, ops and support can be logged at **1 point per hour**, approved by the Lead, up to **20 points per member per month**.
 6. **Commons work counts too:** governance, Steward duties, mentoring, docs and sales. It's estimated as tasks the same way and approved by a Lead or Steward. It earns pool points but no product contributor share.
 
-Leads can't approve their own points. Any member can challenge a points entry within **14 days [placeholder]**, the same as for [reputation](../governance/reputation.md). Points for revenue are a separate ledger from reputation points for voting.
+Leads can't approve their own points. Any member can challenge a points entry within **14 days**, the same as for [reputation](../governance/reputation.md). Points for revenue are a separate ledger from reputation points for voting.
 
 ```mermaid
 flowchart LR
@@ -108,7 +108,7 @@ member_i gets  pool × quarter_points_i ÷ quarter_points_all
 ```
 
 - **Quarter points** are all points a member earned in the quarter: product, client and commons work.
-- A calendar quarter is close to the Charter's **Active** window ("contributed in the last 90 days [placeholder]"). Active status itself doesn't change. The pool just pays for points earned in the quarter, so if you earned none this quarter, your share is zero.
+- A calendar quarter is close to the Charter's **Active** window ("contributed in the last 90 days"). Active status itself doesn't change. The pool just pays for points earned in the quarter, so if you earned none this quarter, your share is zero.
 - **Members who stop contributing stop receiving pool payouts.** They keep their product contributor share (section 2).
 - Points earned before a member leaves still count in that quarter's round.
 - If nobody earned points in a quarter, the pool goes to the treasury.
@@ -125,7 +125,7 @@ A product proposal that reaches the Planning stage (see [Proposal lifecycle](../
 - **Expected expenses:** hosting, tools, services. How these are funded is for the expenses proposal.
 - **The revenue path:** pricing, and when first revenue is expected.
 
-If accepted points go over the total estimate by more than **25% [placeholder]**, the team publishes a new estimate and the backers re-confirm before work continues.
+If accepted points go over the total estimate by more than **25%**, the team publishes a new estimate and the backers re-confirm before work continues.
 
 ## Worked example
 A fictional year with one product, one client contract and one sponsor. The tables below are generated by [`sim/payouts.py`](sim/payouts.py), which checks every month that money in equals money paid out plus the treasury and the pool. Run `python3 docs/economics/sim/payouts.py` to reproduce them. To try other numbers, change the scenario in the script and run it with `--update-doc`.
@@ -236,4 +236,3 @@ Each of these is a separate decision:
 - **Early-risk bonus:** whether points earned before a product has any revenue count extra, e.g. ×2.
 - **Taxes and payment mechanics:** these depend on the [legal entity](legal-entity-options.md).
 
-If this proposal is adopted, [Economic model](model.md) section 1 links here for "split by contribution", and the contribution question in [Open questions](../open-questions.md) is closed.

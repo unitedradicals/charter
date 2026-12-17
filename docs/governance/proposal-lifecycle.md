@@ -20,24 +20,24 @@
 ### 2. Backed
 - Reaches **5 committed backers** — members who pledge real hours (e.g., ≥ 5 h/week) if it is approved.
 - Commitment is the filter: popular-but-unstaffed ideas don't reach a vote.
-- The author (or a backer) volunteers as **prospective Project Lead**.
+- The author has the first right to be **Project Lead**. If they pass, a backer volunteers (see [Team selection](team-selection.md)).
 
 ### 3. Voting
 - A **Standard vote** per [Voting](voting.md): 7 days, > 50% weighted, 20% quorum.
 - **Rejected** proposals may be revised and resubmitted after 30 days.
 
 ### 4. Approved
-- Backers confirm the **Project Lead**.
+- The author becomes the **Project Lead**. If they passed, the backers confirm the backer who volunteered.
 - Project gets a channel, a repository, and a slot on the public project board.
 
 ### 5. Planning (≤ 2 weeks)
-- The team produces a short plan: MVP scope, milestones, roles, and a **first-revenue target**.
+- The team produces a short plan: MVP scope, milestones, roles, each member's weekly commitment, and a **first-revenue target**.
 - Plan is published to members; no second vote needed unless scope changes materially.
 
 ### 6. Building
 - The team self-organizes. Maintainers own technical decisions; the Lead owns delivery.
 - Monthly public status update (progress, blockers, hours contributed).
-- Members can join an active project by agreement with the Lead.
+- Members can join an active project by agreement with the Lead. If a member steps away, the team follows [Team selection](team-selection.md#4-when-a-member-steps-away).
 - **Stalled:** no meaningful progress for **60 days** → Stewards check in; the team either recovers, reduces scope, or the project is retired.
 
 ### 7. Shipped

@@ -15,8 +15,8 @@
 - [x] Turn on GitHub Discussions for proposals
 - [ ] Set up Discord channels and roles
 - [ ] Soft launch to personal networks (from Nov 18); a founding core sets the rules before the public launch
-- [ ] **Ratification vote** of the Charter by founding members (Dec 7–13, see [Founding round](founding-round.md))
-- [ ] First Stewards Council confirmed with the ratification vote
+- [x] **Charter v1.0 ratified** by the founding members (December 2026, see [Founding round](founding-round.md))
+- [x] First Stewards Council confirmed with the ratification
 
 ## Phase 1 — First win (~2 → 6 months)
 **Goal:** prove the model works by shipping something and earning first revenue.

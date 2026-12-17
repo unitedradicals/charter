@@ -10,13 +10,13 @@ Decisions not yet made. Each will be settled by the founders (Phase 0) or by a m
 - [ ] **Logo** built around the √ symbol.
 
 ## Governance
-- [ ] Confirm all **[placeholder]** values: backer threshold, quorum, vote durations, decay periods.
+- [x] Confirm the founding values (backer threshold, quorum, vote durations, decay periods): set in Charter v1.0.
 - [ ] **Identity verification** method that prevents duplicate accounts without being invasive.
-- [ ] Is founding membership capped (e.g., first 25) and does it carry any lasting privilege? *(Recommendation: no lasting privilege.)*
+- [x] Founding membership: everyone who introduced themselves before the ratification vote. It carries no lasting privilege.
 
 ## Economics
-- [ ] Final **revenue split** percentages (products 60/25/15, client work 85/15).
-- [ ] How to measure **contribution** for revenue share fairly: hours, reputation, or a mix?
+- [x] **Revenue split:** products 60/25/15, client work 85/15 (Charter v1.0).
+- [x] **Contribution** for revenue share: points tied to estimates (see [Payouts](economics/payouts.md)).
 - [ ] **Sponsorship without open source:** which channels work? Direct agreements, Patreon-style memberships, corporate partnerships? Most OSS platforms expect public code.
 - [ ] Should members ever pay **dues**? *(Recommendation: no, at least until there's revenue.)*
 - [ ] Policy on **outside investment**, if any.

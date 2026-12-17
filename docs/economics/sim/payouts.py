@@ -25,7 +25,7 @@ import sys
 from collections import defaultdict
 
 # ---------------------------------------------------------------------------
-# Rules [placeholder values, set by the founding round]
+# Rules (Charter v1.0 values)
 # ---------------------------------------------------------------------------
 PRODUCT_SPLIT = {"contributors": 60, "treasury": 25, "pool": 15}  # 12:5:3
 CLIENT_SPLIT = {"members": 85, "treasury": 15}  # 17:3

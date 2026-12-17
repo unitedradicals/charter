@@ -1,6 +1,6 @@
 # Proposal lifecycle
 
-*v0.1 draft.* How an idea becomes a shipped product (or gets retired).
+*v1.0.* How an idea becomes a shipped product (or gets retired).
 
 ```
  Idea ──▶ Backed ──▶ Voting ──▶ Approved ──▶ Planning ──▶ Building ──▶ Shipped
@@ -15,10 +15,10 @@
 - Any member opens a proposal using the [proposal template](../../.github/ISSUE_TEMPLATE/proposal.md).
 - Must cover: problem, solution, target users, **revenue path**, rough effort, skills needed.
 - Discussion is open to all members.
-- **Expires** after **30 days [placeholder]** without reaching Backed.
+- **Expires** after **30 days** without reaching Backed.
 
 ### 2. Backed
-- Reaches **5 committed backers [placeholder]** — members who pledge real hours (e.g., ≥ 5 h/week) if it is approved.
+- Reaches **5 committed backers** — members who pledge real hours (e.g., ≥ 5 h/week) if it is approved.
 - Commitment is the filter: popular-but-unstaffed ideas don't reach a vote.
 - The author (or a backer) volunteers as **prospective Project Lead**.
 
@@ -38,7 +38,7 @@
 - The team self-organizes. Maintainers own technical decisions; the Lead owns delivery.
 - Monthly public status update (progress, blockers, hours contributed).
 - Members can join an active project by agreement with the Lead.
-- **Stalled:** no meaningful progress for **60 days [placeholder]** → Stewards check in; the team either recovers, reduces scope, or the project is retired.
+- **Stalled:** no meaningful progress for **60 days** → Stewards check in; the team either recovers, reduces scope, or the project is retired.
 
 ### 7. Shipped
 - Product is live and (ideally) earning. Revenue flows per the [economic model](../economics/model.md).
@@ -50,4 +50,4 @@
 ## Rules of thumb
 - **Scope small.** Proposals targeting an MVP in ≤ 3 months are strongly preferred.
 - **Revenue path required.** "We'll figure out monetization later" is not accepted for product proposals (internal tooling for the Union itself is the exception).
-- **Max concurrent projects** per member: **2 [placeholder]**, to prevent overcommitment.
+- **Max concurrent projects** per member: **2**, to prevent overcommitment.

@@ -6,7 +6,7 @@
 
 🌐 [unitedradicals.com](https://unitedradicals.com) · [Brand](docs/brand.md)
 
-**Status:** Phase 0 — founding documents (v0.1 draft, not yet ratified)
+**Status:** Phase 0 — founding documents (Charter v1.0)
 
 ## What is this?
 

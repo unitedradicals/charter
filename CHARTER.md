@@ -23,7 +23,7 @@ The Union is a worker-owned collective that proposes, builds, and sells software
 | **Member** | Propose, back, vote, contribute | Joins per §2 |
 | **Project Lead** | Owns delivery of one approved project; forms the team | The proposer, or if they pass, a backer confirmed by the backers (see [Team selection](docs/governance/team-selection.md)) |
 | **Maintainer** | Owns code quality and technical decisions within a project | Appointed by Project Lead |
-| **Stewards Council** | Runs the voting process, treasury, moderation, legal; does **not** decide what gets built | Elected by all members, **5 seats**, 6-month terms, max 2 consecutive |
+| **Stewards Council** | Runs the voting process, treasury, moderation, legal; reviews and approves Project Leads' team choices, re-estimates and points; does **not** decide what gets built | Elected by all members, **5 seats**, 6-month terms, max 2 consecutive |
 
 The **first Stewards Council**, confirmed with the ratification (§8), is:
 

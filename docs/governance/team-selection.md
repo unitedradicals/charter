@@ -36,7 +36,7 @@ The Lead invites members onto the team and decides who joins. The team must cove
 - The Lead can bring in anyone the project needs: Union members or outside contractors.
 - The limit of **2 concurrent projects** per member still applies.
 
-**Checks on the Lead.** The Stewards review and approve the Lead's choice of team, their re-estimates and the points they approve.
+**Checks on the Lead.** The Stewards review and approve the Lead's choice of team, their re-estimates and the points they approve. A Steward who is also the project's Lead sits out, and the other Stewards decide.
 
 ## 3. Estimates and commitment
 Before work starts, each team member:
@@ -49,7 +49,7 @@ The commitments go into the project plan next to the estimate. That way the plan
 People's lives change. Someone gets pulled onto another Union project, finds a job or simply runs out of time. When that happens:
 
 1. **The member gives at least 2 weeks' notice**, and hands over their open tasks: where the work stands, what's left and anything the next person needs to know.
-2. **The rest of the team decides how to go on**, by simple majority of the remaining members. There are two options:
+2. **The rest of the team decides how to go on**, by simple majority of the remaining members. If it's a tie, the Stewards decide. There are two options:
    - **Split the work.** The remaining members take over the open tasks among themselves.
    - **Bring someone in.** The team invites someone new, a Union member or an outside contractor, to take over the open tasks and the commitment.
 3. **The plan is updated.** The new owners of each task and any changes to commitments or the timeline are published.
@@ -79,6 +79,5 @@ Ana, Boris and Vera build a product. Vera finds a full-time job halfway through 
 Vera keeps 40 points on the product and keeps earning a contributor share for as long as it sells. Ana and Boris took over the rest of Vera's work, so they earn the points for it.
 
 ## Not decided yet
-These questions are still open and aren't part of the rules above. Each can come back as a separate proposal:
-- **Ties.** Who breaks a tie when the remaining team is split evenly?
+This question is still open and isn't part of the rules above:
 - **Paying outside contractors.** Paying someone outside the Union is an expense, so this waits for the expenses proposal.

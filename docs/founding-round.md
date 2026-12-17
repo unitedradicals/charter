@@ -13,6 +13,7 @@ The Charter started as a v0.1 draft, with every value marked **[placeholder]** a
 | **Dec 7 – Dec 13** | **Ratification vote.** Under [Charter §8](../CHARTER.md#8-ratification), the Charter takes effect when a simple majority of the votes cast by the founding members approve it, with at least 5 votes in favour. The same vote confirms the first Stewards Council. |
 | **Nov 23 – Dec 13** | **Ideas call.** Post what we should build in [Ideas](https://github.com/unitedradicals/charter/discussions/categories/ideas). |
 | **Dec 14 – Dec 20** | Ideas with 5 committed backers go to the **first proposal vote**. |
+| **Dec 17** | **Charter v1.0 ratified.** The founding members approved it on a call and confirmed the [first Stewards Council](../CHARTER.md#3-roles). |
 | **Before any code** | Everyone contributing signs the interim **Contributor Agreement** ([IP & licensing](economics/ip-and-licensing.md)). |
 | **January 2027** | The first project team forms. |
 

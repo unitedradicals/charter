@@ -1,6 +1,6 @@
 # Charter
 
-*v1.0, proposed for ratification by the founding members. It takes effect as set out in §8.*
+*v1.0, ratified by the founding members in December 2026 (see §8).*
 
 ## 1. Purpose
 
@@ -21,11 +21,19 @@ The Union is a worker-owned collective that proposes, builds, and sells software
 | Role | Responsibility | How chosen |
 |---|---|---|
 | **Member** | Propose, back, vote, contribute | Joins per §2 |
-| **Project Lead** | Owns delivery of one approved project; forms the team | Elected by that project's backers |
+| **Project Lead** | Owns delivery of one approved project; forms the team | The proposer, or if they pass, a backer confirmed by the backers (see [Team selection](docs/governance/team-selection.md)) |
 | **Maintainer** | Owns code quality and technical decisions within a project | Appointed by Project Lead |
 | **Stewards Council** | Runs the voting process, treasury, moderation, legal; does **not** decide what gets built | Elected by all members, **5 seats**, 6-month terms, max 2 consecutive |
 
-The ratification vote (§8) also confirms the **first Stewards Council**, named in the vote announcement. Their first term ends 6 months after this Charter takes effect, and counts toward the limit of 2 consecutive terms. After that, Stewards are elected per [Voting](docs/governance/voting.md).
+The **first Stewards Council**, confirmed with the ratification (§8), is:
+
+- Kalin (@kmuzdrakov)
+- Teodora (@tpetrova9100)
+- Andrey
+- Silviya (@SilviyaPBrayanova)
+- Georgi Velkov (@georgi-ve)
+
+Their first term ends 6 months after this Charter takes effect, and counts toward the limit of 2 consecutive terms. After that, Stewards are elected per [Voting](docs/governance/voting.md).
 
 ## 4. Decision-making
 
@@ -52,5 +60,7 @@ Any member may propose an amendment using the standard proposal process. Amendme
 ## 8. Ratification
 
 This Charter takes effect when approved by a simple majority of the votes cast by the **founding members**, with at least **5 votes in favour**. The founding members are everyone who has introduced themselves per §2.2 before the ratification vote opens. Until then, it serves as a working draft.
+
+**Ratified:** the founding members approved this Charter on a call. The decision was recorded on **December 17, 2026**, and the Charter takes effect from that date.
 
 **8.1 Transitional rule for tenders.** Until **January 31, 2027**, the Stewards Council may approve a bid in a public tender, and the contract if it's won, without the Standard vote that §4.1 requires for contracts above €25k. This covers bids with a submission deadline before that date. The Stewards decide by a simple majority, publish the decision and their reasons to all members before the bid is submitted, and report the outcome. Payouts follow the client work rules in [Payouts](docs/economics/payouts.md).

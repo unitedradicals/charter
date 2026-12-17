@@ -21,7 +21,7 @@ The Charter and the governance and economics docs are **v1.0**, set by the found
 | `MANIFESTO.md` | Why we exist, beliefs. **Mirrored on the website** (see below) |
 | `CHARTER.md` | The constitution: membership, roles, decisions, amendments, ratification |
 | `CONTRIBUTING.md` | How to join, propose, back a proposal |
-| `docs/governance/` | `voting.md`, `proposal-lifecycle.md`, `reputation.md` |
+| `docs/governance/` | `voting.md`, `proposal-lifecycle.md`, `reputation.md`, `team-selection.md` |
 | `docs/economics/` | `model.md` (revenue splits), `ip-and-licensing.md`, `legal-entity-options.md` |
 | `docs/founding-round.md` | Founding round timeline (Nov 23 – Dec 2026) |
 | `docs/roadmap.md`, `docs/open-questions.md` | Phases and unresolved decisions |

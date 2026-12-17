@@ -31,12 +31,12 @@ A point is a unit of agreed work. To calibrate, **1 point ≈ 1 hour of focused 
 **How points are earned:**
 1. **Estimate first.** Before a product or client contract starts, the team breaks it into milestones and tasks and estimates each task in points. The estimate is public.
 2. **Earn on acceptance.** A task's points go to whoever did it once it's reviewed and merged, or once the milestone is accepted. A fast member earns the same points in less time. A slow member doesn't earn more.
-3. **Re-estimate in the open.** If a task turns out bigger than expected, the Project Lead re-estimates it *before* it's finished, and the change is logged with a reason. Re-estimating after the fact isn't allowed.
+3. **Re-estimate in the open.** If a task turns out bigger than expected, the Project Lead re-estimates it *before* it's finished, and the change is logged with a reason. The Stewards review and approve it. Re-estimating after the fact isn't allowed.
 4. **Reviews earn points.** The reviewer of an accepted task earns **10%** of its points, on top of the doer's points.
 5. **Unplanned work** like urgent bugs, ops and support can be logged at **1 point per hour**, approved by the Lead, up to **20 points per member per month**.
 6. **Commons work counts too:** governance, Steward duties, mentoring, docs and sales. It's estimated as tasks the same way and approved by a Lead or Steward. It earns pool points but no product contributor share.
 
-Leads can't approve their own points. Any member can challenge a points entry within **14 days**, the same as for [reputation](../governance/reputation.md). Points for revenue are a separate ledger from reputation points for voting.
+Leads can't approve their own points. The Stewards review and approve the points a Lead approves (see [Team selection](../governance/team-selection.md#2-the-lead-chooses-the-team)). Any member can challenge a points entry within **14 days**, the same as for [reputation](../governance/reputation.md). Points for revenue are a separate ledger from reputation points for voting.
 
 ```mermaid
 flowchart LR

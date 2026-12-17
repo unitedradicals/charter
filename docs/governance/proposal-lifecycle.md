@@ -32,6 +32,7 @@
 
 ### 5. Planning (≤ 2 weeks)
 - The team produces a short plan: MVP scope, milestones, roles, each member's weekly commitment, and a **first-revenue target**.
+- The Lead chooses the team, and the Stewards review and approve it (see [Team selection](team-selection.md#2-the-lead-chooses-the-team)).
 - Plan is published to members; no second vote needed unless scope changes materially.
 
 ### 6. Building

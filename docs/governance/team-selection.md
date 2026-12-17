@@ -6,7 +6,7 @@ This document answers one question: **who works on a project, and what happens w
 
 ## In short
 - **Whoever proposes an idea has the first right to lead it.** They become the project's Project Lead (the product owner) if they want the role.
-- **The Lead chooses the team.**
+- **The Lead chooses the team**, and the Stewards review and approve it.
 - **Each team member estimates their tasks and commits to a weekly amount of time**, in hours or points.
 - **If a member can no longer give their time**, because they're needed elsewhere or found another job, the rest of the team decides how to go on: split the member's work among themselves, or bring someone new in.
 - **Either way, the payout follows the points.** Everyone is paid by the payouts formula for the tasks they did, including the member who left.
@@ -31,9 +31,12 @@ Why: the person who saw the problem and wrote the proposal usually knows best wh
 The Lead invites members onto the team and decides who joins. The team must cover the roles and skills in the proposal.
 
 - The team is **published** at the Planning stage, with each member's role and commitment, as [Payouts](../economics/payouts.md) already requires.
-- The [backers](proposal-lifecycle.md#2-backed) pledged hours to get the idea to a vote, so the Lead invites them first.
+- The [backers](proposal-lifecycle.md#2-backed) pledged hours to get the idea to a vote, so the Lead invites them first. The Lead can leave a backer off the team, and tells the Stewards when they do.
 - Members can still ask to join a project. The Lead decides.
+- The Lead can bring in anyone the project needs: Union members or outside contractors.
 - The limit of **2 concurrent projects** per member still applies.
+
+**Checks on the Lead.** The Stewards review and approve the Lead's choice of team, their re-estimates and the points they approve.
 
 ## 3. Estimates and commitment
 Before work starts, each team member:
@@ -45,11 +48,15 @@ The commitments go into the project plan next to the estimate. That way the plan
 ## 4. When a member steps away
 People's lives change. Someone gets pulled onto another Union project, finds a job or simply runs out of time. When that happens:
 
-1. **The member tells the team** as early as they can, and hands over their open tasks: where the work stands, what's left and anything the next person needs to know.
-2. **The rest of the team decides how to go on.** There are two options:
+1. **The member gives at least 2 weeks' notice**, and hands over their open tasks: where the work stands, what's left and anything the next person needs to know.
+2. **The rest of the team decides how to go on**, by simple majority of the remaining members. There are two options:
    - **Split the work.** The remaining members take over the open tasks among themselves.
-   - **Bring someone in.** The team invites a new member to take over the open tasks and the commitment.
+   - **Bring someone in.** The team invites someone new, a Union member or an outside contractor, to take over the open tasks and the commitment.
 3. **The plan is updated.** The new owners of each task and any changes to commitments or the timeline are published.
+
+**If the Lead steps away,** the team and the Stewards decide together what to do.
+
+**If a member keeps missing their commitment** without a word, the Stewards decide what to do, including whether to treat it as stepping away.
 
 If the remaining commitments can't cover the plan, the team cuts scope or moves milestones out. If that pushes accepted points more than **25%** over the estimate, the backers re-confirm, as in [Payouts](../economics/payouts.md).
 
@@ -73,10 +80,5 @@ Vera keeps 40 points on the product and keeps earning a contributor share for as
 
 ## Not decided yet
 These questions are still open and aren't part of the rules above. Each can come back as a separate proposal:
-- **Backers and the team.** Backers pledge real hours to get an idea to a vote. Can the Lead leave a backer off the team, and if so, should they say why?
-- **Checks on the Lead.** The Lead picks the team and, under [Payouts](../economics/payouts.md), re-estimates tasks and approves points. Is that too much in one person's hands? Should the team or the Stewards be able to review it?
-- **If the Lead steps away.** Does the team pick a new Lead from among themselves, or do the backers confirm one?
-- **How the team decides.** Is it a simple majority of the remaining members? Who breaks a tie?
-- **Who can be brought in.** Only Union members, or outside contractors too? Paying an outsider is an expense, so that would wait for the expenses proposal.
-- **Missed commitments.** If a member keeps missing their commitment without a word, e.g. for **3 weeks**, should the team treat it as stepping away?
-- **Notice.** Should members give a minimum notice before stepping away, e.g. **2 weeks**?
+- **Ties.** Who breaks a tie when the remaining team is split evenly?
+- **Paying outside contractors.** Paying someone outside the Union is an expense, so this waits for the expenses proposal.

@@ -1,18 +1,21 @@
 # Contributing
 
-Thanks for wanting to build with us. During Phase 0, everything happens in this repository and in our community channels.
+Thanks for wanting to build with us. The rules and the membership record are public, in this repository. Ideas, proposals and votes are for members only, in the private [members repo](https://github.com/unitedradicals/members).
 
 ## Step 1: Introduce yourself
-Read the [welcome post](https://github.com/unitedradicals/charter/discussions/1) and start your own discussion in **[Introductions](https://github.com/unitedradicals/charter/discussions/categories/introductions)** using its template. This is how you officially join (see [Charter §2.2](CHARTER.md)). For casual chat, join us on [Discord](https://unitedradicals.com/discord).
+Read the [welcome post](https://github.com/unitedradicals/charter/discussions/1) and start your own discussion in **[Introductions](https://github.com/unitedradicals/charter/discussions/categories/introductions)** using its template. This is how you officially join (see [Charter §2.2](CHARTER.md)). A Steward then gives you access to the members repo. For casual chat, join us on [Discord](https://unitedradicals.com/discord).
 
 ## Where things happen
-| Discussion category | Use it for |
-|---|---|
-| 👋 Introductions | Joining: one post per new member |
-| 💡 Ideas | Early, informal ideas before they become proposals |
-| 🗳️ Proposals | Formal proposals (or open an issue with the Proposal template) |
-| ❓ Q&A | Questions about the Union, governance and processes |
-| 📣 Announcements | Official news from the Stewards (read-only) |
+| Where | Use it for | Who sees it |
+|---|---|---|
+| 👋 Introductions (this repo) | Joining: one post per new member | Everyone |
+| ❓ Q&A (this repo) | Questions about the Union, governance and processes | Everyone |
+| 📣 Announcements (this repo) | Official news from the Stewards | Everyone |
+| 💡 [Ideas](https://github.com/unitedradicals/members/discussions/categories/ideas) (members repo) | Early, informal ideas before they become proposals | Members |
+| 🗳️ Proposals (members repo) | Formal proposals | Members |
+| 📊 [Polls](https://github.com/unitedradicals/members/discussions/categories/polls) (members repo) | Votes | Members |
+
+Members' ideas stay in the Union. Please don't post them here, and don't share them outside without the author's OK.
 
 ## Ways to contribute right now
 1. **Join the [Founding round](docs/founding-round.md)** (until Dec 13): help set the Charter's final rules and pick what we build first.
@@ -23,9 +26,9 @@ Read the [welcome post](https://github.com/unitedradicals/charter/discussions/1)
 6. **Recruit.** Know a great engineer who was laid off? Invite them.
 
 ## Submitting a proposal
-1. Open a new issue using the **Proposal** template (`.github/ISSUE_TEMPLATE/proposal.md`).
+1. In the [members repo](https://github.com/unitedradicals/members), open a discussion in Proposals using the [proposal template](https://github.com/unitedradicals/members/blob/main/.github/ISSUE_TEMPLATE/proposal.md).
 2. Fill in every section — especially the **revenue path** and **effort estimate**.
-3. Share it with the community and gather **5 committed backers**.
+3. Share it with members and gather **5 committed backers**.
 4. Follow the [Proposal lifecycle](docs/governance/proposal-lifecycle.md) from there.
 
 ## Backing a proposal

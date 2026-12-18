@@ -12,9 +12,9 @@
 ## Stages
 
 ### 1. Idea
-- Any member opens a proposal using the [proposal template](../../.github/ISSUE_TEMPLATE/proposal.md).
+- Any member opens a proposal in the private [members repo](https://github.com/unitedradicals/members), using the [proposal template](https://github.com/unitedradicals/members/blob/main/.github/ISSUE_TEMPLATE/proposal.md).
 - Must cover: problem, solution, target users, **revenue path**, rough effort, skills needed.
-- Discussion is open to all members.
+- Discussion is open to all members, and only to members. Ideas stay in the Union until the project decides to go public.
 - **Expires** after **30 days** without reaching Backed.
 
 ### 2. Backed
